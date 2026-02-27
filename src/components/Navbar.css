@@ -1,0 +1,32 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  background: white;
+}
+
+.links a {
+  margin: 0 10px;
+  text-decoration: none;
+  color: black;
+}
+
+.links a.active {
+  font-weight: bold;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  background: white;
+  border-radius: 20px;
+  margin: 20px;
+}
+
+.sign-up {
+    color: aliceblue;
+    background-color: rgb(78, 78, 235);
+}
